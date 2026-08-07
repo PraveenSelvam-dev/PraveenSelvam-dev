@@ -1,106 +1,61 @@
-<!-- ========================================= -->
-<!--          PRAVEEN SELVAM GITHUB            -->
-<!-- ========================================= -->
+<h1 align="center">Hi 👋, I'm Praveen Selvam</h1>
+<h3 align="center">
+Full Stack Web Developer • Laravel • PHP • Angular • MySQL
+</h3>
 
-<div align="center">
-
-# 👋 Hi, I'm Praveen Selvam
-
-### 💻 Full Stack Web Developer • Laravel • PHP • Angular • MySQL
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3500&pause=1200&color=00C2FF&center=true&vCenter=true&random=false&width=750&lines=Full+Stack+Web+Developer;Laravel+%7C+PHP+%7C+Angular+Developer;Building+Scalable+SaaS+Applications;REST+API+Developer;Always+Learning+New+Technologies;Turning+Ideas+Into+Reality+Through+Code" />
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=PraveenSelvam-dev&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
-
-<img src="https://img.shields.io/github/followers/PraveenSelvam-dev?style=for-the-badge&logo=github"/>
-
-<img src="https://img.shields.io/github/stars/PraveenSelvam-dev?style=for-the-badge"/>
-
-</div>
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=26&duration=3500&pause=1000&center=true&vCenter=true&width=700&lines=Laravel+Developer;Full+Stack+Web+Developer;PHP+%7C+Angular+Developer;Building+Modern+Web+Applications;Always+Learning+New+Technologies" />
+</p>
 
 ---
 
-# 🚀 About Me
+<table>
+<tr>
+<td width="60%">
 
-```javascript
-const praveen = {
-    name: "Praveen Selvam",
-    role: "Full Stack Web Developer",
-    location: "India 🇮🇳",
+## 👨‍💻 About Me
 
-    code: [
-        "PHP",
-        "JavaScript",
-        "Java",
-        "HTML",
-        "CSS"
-    ],
+💻 Passionate Full Stack Web Developer
 
-    frontend: [
-        "Angular",
-        "AngularJS",
-        "Bootstrap",
-        "jQuery"
-    ],
+🚀 Building scalable SaaS applications
 
-    backend: [
-        "Laravel",
-        "REST APIs",
-        "Spring Boot (Learning)"
-    ],
+🌱 Learning
 
-    databases: [
-        "MySQL",
-        "MongoDB",
-        "MariaDB"
-    ],
+- Java
+- Spring Boot
+- REST API
+- System Design
+- Cloud Technologies
 
-    tools: [
-        "Git",
-        "GitHub",
-        "Postman",
-        "VS Code"
-    ],
+⚡ Skills
 
-    currentlyLearning: [
-        "Spring Boot",
-        "Java",
-        "Microservices",
-        "Cloud"
-    ],
+- Laravel
+- PHP
+- Angular
+- MySQL
+- Bootstrap
+- jQuery
 
-    interests: [
-        "SaaS",
-        "AI",
-        "System Design",
-        "Open Source"
-    ],
+🎯 Goal
 
-    motto: "Code. Learn. Build. Repeat."
-}
-```
+Build products that solve real-world problems.
 
----
+📫 Reach Me
 
-# 🌟 What I Do
+**Email**
 
-🚀 Build modern Full Stack Web Applications
+slpraveen13@gmail.com
 
-⚡ Develop scalable SaaS platforms
+</td>
 
-🔐 Create secure REST APIs
+<td width="40%">
 
-📱 Design responsive UI/UX
+<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="300">
 
-🛠 Build reusable backend architecture
+</td>
 
-📚 Continuously learn modern technologies
-
-🤝 Contribute to Open Source
-
-💡 Transform business ideas into real products
+</tr>
+</table>
 
 ---
 
@@ -109,19 +64,19 @@ const praveen = {
 <p align="center">
 
 <a href="https://linkedin.com/in/praveens1301">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://instagram.com/impraveen__13">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<a href="mailto:slpraveen13@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
 <a href="https://github.com/PraveenSelvam-dev">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=github"/>
+</a>
+
+<a href="mailto:slpraveen13@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail"/>
+</a>
+
+<a href="https://instagram.com/impraveen__13">
+<img src="https://skillicons.dev/icons?i=instagram"/>
 </a>
 
 </p>
@@ -130,51 +85,25 @@ const praveen = {
 
 # 💻 Tech Stack
 
-## Languages
-
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=php,java,js,html,css"/>
-
-</p>
-
-## Frontend
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=angular,bootstrap,jquery"/>
-
-</p>
-
-## Backend
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=laravel"/>
-
-</p>
-
-## Database
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
-
-<img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white"/>
-
-</p>
-
-## Tools
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,angular,bootstrap,jquery,mysql,mongodb,git,github,vscode,postman"/>
 
 </p>
 
 ---
 
-# 📈 GitHub Statistics
+# 🚀 Currently Learning
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,docker,aws"/>
+
+</p>
+
+---
+
+# 📊 GitHub Stats
 
 <p align="center">
 
@@ -196,68 +125,50 @@ const praveen = {
 
 ---
 
-# 📊 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PraveenSelvam-dev&theme=tokyo-night&hide_border=true"/>
-
-</p>
-
----
-
 # 🏆 GitHub Trophies
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=PraveenSelvam-dev&theme=tokyonight&margin-w=15&margin-h=15&column=4"/>
+<img src="https://github-profile-trophy.vercel.app/?username=PraveenSelvam-dev&theme=tokyonight&no-frame=true&row=1&column=6"/>
 
 </p>
 
 ---
 
-# 🚀 Featured Projects
+# 📈 Contribution Graph
 
-| 🚀 Project | 💡 Description |
-|------------|----------------|
-| **BizVerse** | Multi-Vendor Business Platform |
-| **SkillVerse** | Skill Marketplace Platform |
-| **Happy Connect** | Social Media Platform |
-| **Nexus Hub** | Portfolio & SaaS Platform |
-| **AI Dashboard** | Business Analytics Dashboard |
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=PraveenSelvam-dev&theme=tokyo-night"/>
+
+</p>
 
 ---
 
-# 🎯 Current Goals
+# 👀 Profile Views
 
-✅ Become a Senior Full Stack Developer
+<p align="center">
 
-✅ Master Spring Boot
+<img src="https://komarev.com/ghpvc/?username=PraveenSelvam-dev&style=for-the-badge&color=blue"/>
 
-✅ Learn Microservices
-
-✅ Build Enterprise SaaS Applications
-
-✅ Contribute to Open Source
-
-✅ Learn AWS & Docker
-
-✅ Improve System Design Skills
+</p>
 
 ---
 
-# 💬 Quote I Believe In
+# 💬 Quote
 
-> **"Great software isn't just written—it is thoughtfully designed, continuously improved, and built to solve real problems."**
+<p align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+
+</p>
 
 ---
 
-<div align="center">
+# ❤️ Thanks For Visiting
 
-## ⭐ Thanks for visiting my profile!
+<p align="center">
 
-### If you like my work, consider giving a ⭐ to my repositories.
+<img src="https://readme-jokes.vercel.app/api?theme=tokyonight"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:0072FF&height=120&section=footer"/>
-
-</div>
+</p>
